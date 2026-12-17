@@ -10,11 +10,11 @@ BLUE = (0, 0, 255)
 WHITE = (255, 255, 255)
 
 # Setting okna - vse od výšky !!! (určuje počet dlazdic aj!)
-HEIGHT = int(800)
+HEIGHT = int(650)
 
 
 # Dopocitavam vse uz:
-WIDTH = int(HEIGHT*1.3) # SIRKA OBRAZOVKY - prostor navíc pro menu o 30%
+WIDTH = int(HEIGHT*1.7) # SIRKA OBRAZOVKY - prostor navíc pro menu o 30%
 
 # VELIKOST TILE:
 TILESIZE = int(HEIGHT//10) # 10 dlazdic na výšku # DLAZDICE
