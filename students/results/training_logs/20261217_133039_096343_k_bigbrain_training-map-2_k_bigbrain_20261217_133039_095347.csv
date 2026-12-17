@@ -1,0 +1,2 @@
+run_id,timestamp,agent_name,map_name,mode,generation,completed_generations,generations_total,best_score,avg_score,median_score,crashed_count,cars_total,cars_active,best_score_all,stagnation_epochs,time_s,max_time_s,save_as,load_from,wrong_way_count,out_count,max_laps
+20261217_133039_096343_k_bigbrain_training-map-2_k_bigbrain_20261217_133039_095347,2026-12-17T13:30:44,k_bigbrain,training-map-2,load,0,1,3,7.301804,7.190883,7.243305,0,10,10,7.301804,0,5.0,5.0,k_bigbrain_20261217_133039_095347.npz,k_bigbrain_20261217_131539_187280.npz,0,0,0
